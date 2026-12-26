@@ -1,0 +1,10 @@
+{
+  "name": "bell-bots",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Example custom bot for Bell with webhook support.",
+  "scripts": {
+    "start": "node bot.mjs"
+  }
+}
